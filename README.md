@@ -11,11 +11,11 @@ Recipe Recommender helps users discover recipes using ingredients they already h
 The application uses Node.js and Express with an HTML, CSS, and JavaScript frontend. Python scripts handle database population, ingredient and measurement normalization with spaCy, model training with PyTorch and Transformers, and substitution generation through Ollama.
 
 ## Project structure
-- server.js — Express server and commented out Supabase API integration.
+- server.js — Express server with automatic Flask/Supabase backend selection.
 - public/ — Frontend page, styles, and background image.
 - database/ — Data preparation, database population, cuisine classification, and ingredient substitution scripts.
 - langModel/ — DistilBERT training and testing scripts.
-- databaseAPI.py — Flask API used for the earlier local backend.
+- databaseAPI.py — Flask API used for the local backend.
 - vercel.json — Vercel deployment configuration.
 
 ## Running locally
